@@ -1,0 +1,21 @@
+body{
+    font-family:"Roboto",sans-serif;
+    font-size: 14px;
+    line-height: 1.28;
+    letter-spacing: -0.02em;
+    color :black;
+
+}
+ol,ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color:inherit;
+}
+address{
+    font-style: normal;
+}
+button{
+    cursor: pointer;
+}
