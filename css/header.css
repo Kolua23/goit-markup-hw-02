@@ -1,15 +1,12 @@
-header{
-    width: 1440px;
-    height: 72px;
-    bottom: 1px;
-    color:#FFFFFF ;
-    border: 1px solid #E7E9FC;
-}
-
-.main-nav-linc li a:hover,
-.main-nav-linc li a:active{
-    color: rgb(0, 255, 38);
-}
-.logo-icon {
-    background-color: rgb(17, 149, 65);
+.logo{
+    width: 115px;
+height: 24px;
+} 
+.logo span{
+font-weight: 700;
+font-size: 18px;
+line-height: 1.33333;
+letter-spacing: 0.03em;
+text-transform: uppercase;
+color: #4d5ae5;
 }
