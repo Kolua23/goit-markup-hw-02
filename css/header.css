@@ -1,0 +1,24 @@
+.header {
+}
+
+.main-ul {
+
+}
+.main-li-link{
+
+}
+.main-a-link {
+font-weight: 500;
+}
+.main-a-link:hover,
+.main-a-link:focus{
+color: yellow;
+}
+.adress {
+}
+.adress-ul {
+}
+.email {
+}
+.phone {
+}

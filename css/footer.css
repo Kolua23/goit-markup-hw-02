@@ -1,0 +1,12 @@
+.footer-container {
+padding: 49px 0 100px;
+width: 1440px;
+background-color: #2e2f42;
+}
+
+.left {
+font-weight: 400;
+font-size: 16px;
+line-height: 1.5;
+color: #f4f4fd;
+}

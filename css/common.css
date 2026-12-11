@@ -1,14 +1,14 @@
+/* Global style */
 body{
     font-family:"Roboto",sans-serif;
+    font-weight: 400;
     font-size: 14px;
     line-height: 1.28;
     letter-spacing: -0.02em;
-    width: 1440px;
-   height: 3276px;
- max-width: 1440px;
-background: #fff;
+   background-color: #fff;
 }
-ul ,li{
+ul ,
+li{
 list-style-type: none;
 }
 a{
@@ -16,8 +16,23 @@ list-style-type: none;
 color: inherit;
 text-decoration: none;
 }
+button{
+    cursor: pointer;
+}
 address{
     font-style: normal;
 }
 
-
+/* base style */
+.logo-icon {
+width: 115px;
+height: 24px;
+}
+.span {
+font-weight: 700;
+font-size: 18px;
+line-height: 1.33;
+letter-spacing: 0.03em;
+text-transform: uppercase;
+color: #4d5ae5;
+}
