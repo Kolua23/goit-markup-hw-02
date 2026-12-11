@@ -15,6 +15,14 @@ font-size: 16px;
 line-height: 1.5;
 letter-spacing: 0.02em;
 }
+.main-a-link:hover,
+.main-a-link:focus,
+.email a:hover,
+.email a:focus,
+.phone a:hover,
+.phone a:focus {
+    color: #404bbf;
+}
 .adress {
 }
 .adress-ul {
