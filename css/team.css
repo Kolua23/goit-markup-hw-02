@@ -1,20 +1,29 @@
-.Container {
+.team {
 
 background: #f4f4fd;
 }
-.Our-Team {
+.team-h2 {
+font-weight: 700;
+font-size: 36px;
+line-height: 1.11111;
+letter-spacing: 0.02em;
 text-align: center;
-color: #2e2f42;
 }
-.Team-Card {
+.team-link{
  box-shadow: 0 2px 1px 0 rgba(46, 47, 66, 0.08), 0 1px 1px 0 rgba(46, 47, 66, 0.16), 0 1px 6px 0 rgba(46, 47, 66, 0.08);
 background: #fff;
 }
 .Name {
+font-weight: 500;
+font-size: 20px;
+line-height: 1.2;
+letter-spacing: 0.02em;
 text-align: center;
-color: #2e2f42;
 }
 .Position {
+font-size: 16px;
+line-height: 1.5;
+letter-spacing: 0.02em;
 text-align: center;
 color: #434455;
 }

@@ -8,11 +8,22 @@ letter-spacing: 0.02em;
 text-align: center;
 color: #2e2f42;
 }
-.Project-List {
+.project-list {
 }
-.Media {
+.media {
 }
-.Project-Cart {
+.project-cart {
+
 }
-.Banking-App {
+.banking-app {
+font-weight: 500;
+font-size: 20px;
+line-height: 1.2;
+letter-spacing: 0.02em;
+}
+.portfolio-p{
+    font-size: 16px;
+line-height: 1.5;
+letter-spacing: 0.02em;
+color: #434455;
 }
