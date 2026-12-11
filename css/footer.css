@@ -1,16 +1,14 @@
 .footer {
-padding: 49px 0 100px;
-width: 1440px;
 background-color: #2e2f42;
 }
 
 .left {
 font-size: 16px;
 line-height: 1.5;
- letter-spacing: 0.03em;
+ letter-spacing: 0.02em;
 color: #f4f4fd;
 }
-#footer .logo-icon{
+.footer .logo-icon{
 font-family: "Raleway", sans-serif;
 font-weight: 700;
 font-size: 18px;
@@ -19,6 +17,6 @@ letter-spacing: 0.03em;
 text-transform: uppercase;
 color: #f4f4fd;
 }
-#footer span{
+.footer span{
     color: #4d5ae5;
 }
